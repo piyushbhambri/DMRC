@@ -46,3 +46,29 @@ for data in data_lines:
 
 print(metro)
 
+def time_to_min():
+    travel_time=input()
+    hours,min=travel_time.split(":")
+    hours=int(hours)
+    min=int(min)
+    travel_time = (hours*60)+(min)
+
+
+    if travel_time<360 and travel_time>1380:
+        return None
+    if (travel_time>=480 and travel_time<=600) or (travel_time>=1020 and travel_time<=1140):
+        freq=4
+    else:
+        freq=8
+
+    min_start=travel_time-360
+    rem=min_start%freq
+
+    if rem==0:
+        return travel_time
+    else:
+        return travel_time+(freq-rem)
+print(time_to_min())
+
+
+
