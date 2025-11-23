@@ -1,0 +1,84 @@
+#Format :- LINE, STARTING_STATION, ENDING_STATION, TRAVEL_TIME_MINUTES, INTERCHANGES(Yes/No), INTERCHANGE_NAME(or NA)
+# Blue line :- (Dwarka Sector 21 ↔ Noida Electronic City / Vaishali)
+
+Blue, Dwarka Sector 21, Dwarka Sector 8, 2, Yes, Airport Express
+Blue, Dwarka Sector 8, Dwarka Sector 9, 2, No, NA
+Blue, Dwarka Sector 9, Dwarka Sector 10, 2, No, NA
+Blue, Dwarka Sector 10, Dwarka Sector 11, 2, No, NA
+Blue, Dwarka Sector 11, Dwarka Sector 12, 2, No, NA
+Blue, Dwarka Sector 12, Dwarka Sector 13, 2, No, NA
+Blue, Dwarka Sector 13, Dwarka Sector 14, 2, No, NA
+Blue, Dwarka Sector 14, Dwarka, 2, No, NA
+Blue, Dwarka, Dwarka Mor, 2, No, NA
+Blue, Dwarka Mor, Nawada, 2, No, NA
+Blue, Nawada, Uttam Nagar West, 2, No, NA
+Blue, Uttam Nagar West, Uttam Nagar East, 2, No, NA
+Blue, Uttam Nagar East, Janakpuri West, 2, No, NA
+Blue, Janakpuri  West, Janakpuri East, 2, Yes, Magenta line
+Blue, Janakpuri East, tilak nagar,  2, No, NA
+Blue, Tilak Nagar, Subash Nagar, 2, No, NA
+Blue, Subash Nagar, Tagore Garden, 2, No, NA
+Blue, Tagore Garden, Rajouri Garden, 2, No, NA
+Blue, Rajouri Garden, Ramesh Nagar, 3, Yes, Pink Line
+Blue, Ramesh Nagar, Moti Nagar,  2, No, NA
+Blue, Moti Nagar, Kirti Nagar, 2, No, NA
+Blue, Kirti  Nagar, Shadipur, 2, Yes, Green Line
+Blue, Shadipur, Patel Nagar, 2, No, NA
+Blue, Patel  Nagar, Rajendra Palace, 2, No, NA
+Blue, Rajendra Palace, Karol Bagh, 2, No, NA
+Blue, Karol Bagh, Jhandewalan, 2, No, NA
+Blue, Jhandewalan, Ramakrishna Ashram Marg, 2, No, NA
+Blue, Ramakrishna Ashram Marg, Rajiv Chowk, 2, No, NA
+Blue, Rajiv Chowk, Barakhamba Road, 1, Yes, Yellow Line
+Blue, Barakhamba Road, Mandi House, 1, No, NA
+Blue, Mandi House, Supreme Court, 2, Yes, Violet Line
+Blue, Supreme Court, Indraprastha, 2, No, NA
+Blue, Indraprastha, Yamuna Bank, 2, No, NA
+Blue, Yamuna Bank, Aksharadham, 3, Yes, Blue Line Branch To Vaishali
+Blue, Aksharadham, Mayur Vihar 1, 2, No, NA
+Blue, Mayur Vihar 1, Mayur Vihar Extension, 1, Yes, Pink Line
+Blue, Mayur Vihar Extension, New Ashok Nagar, 2, No, NA
+Blue, New Ashok Nagar, Noida Sector-15, 2, No, NA
+Blue, Noida Sector-15, Noida Sector-16, 2, No, NA
+Blue, Noida Sector-16, Noida Sector-18, 2, No, NA
+Blue, Noida Sector-18, Botanical Garden, 2, No, NA
+Blue, Botanical Garden, Golf Course, 2, Yes, Magenta Line
+Blue, Golf Course, Noida City Centre, 2, No, NA
+Blue, Noida City Centre, Sector-34 Noida, 2, No, NA
+Blue, Sector-34 Noida, Sector-52 Noida, 2, No, NA
+Blue, Sector-52 Noida, Sector-61 Noida, 2, No, NA
+Blue, Sector-61 Noida, Sector-59 Noida, 2, No, NA
+Blue, Sector-59 Noida, Sector-62 Noida, 2, No, NA
+Blue, Sector-62 Noida, Noida Electronic City, 2, No, NA
+
+
+#Magenta line:-(Janakpuri West ↔ Botanical Garden)
+
+Magenta, Krishna Park Extension, Janakpuri West, 2, No, NA
+Magenta, Janakpuri West, Dabri Mor - Janakpuri South, 3, Yes, Blue Line
+Magenta, Dabri Mor - Janakpuri South, Dashrath Puri, 2, No, NA
+Magenta, Dashrath Puri, Palam, 3, No, NA
+Magenta, Palam, Sadar Bazar Cantonment, 4, No, NA
+Magenta, Sadar Bazar Cantonment, Terminal 1-IGI Airport, 3, No, NA
+Magenta, Terminal 1-IGI Airport, Shankar Vihar, 3, No, NA
+Magenta, Shankar Vihar, Vasant Vihar, 4, No, NA
+Magenta, Vasant Vihar, Munirka, 2, No, NA
+Magenta, Munirka, R. K. Puram, 2, No, NA
+Magenta, R. K. Puram, IIT Delhi, 2, No, NA
+Magenta, IIT Delhi, Hauz Khas, 2, No, NA
+Magenta, Hauz Khas, Panchsheel Park, 3, Yes, Yellow Line
+Magenta, Panchsheel Park, Chirag Delhi, 2, No, NA
+Magenta, Chirag Delhi, Greater Kailash, 2, No, NA
+Magenta, Greater Kailash, Nehru Enclave, 2, No, NA
+Magenta, Nehru Enclave, Kalkaji Mandir, 2, No, NA
+Magenta, Kalkaji Mandir, Okhla NSIC, 1, Yes, Violet Line
+Magenta, Okhla NSIC, Sukhdev Vihar, 2, No, NA
+Magenta, Sukhdev Vihar, Jamia Millia Islamia, 2, No, NA
+Magenta, Jamia Millia Islamia, Okhla Vihar, 1, No, NA
+Magenta, Okhla Vihar, Jasola Vihar Shaheen Bagh, 3, No, NA
+Magenta, Jasola Vihar Shaheen Bagh, Kalindi Kunj, 2, No, NA
+Magenta, Kalindi Kunj, Okhla Bird Sanctuary, 3, No, NA
+Magenta, Okhla Bird Sanctuary, Botanical Garden, 3, No, NA
+
+
+
